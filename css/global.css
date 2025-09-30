@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    background-color: rgb(245, 243, 243);
+}
+
+nav {
+    display: flex;
+    height: 50px;
+    background-color: rgb(229, 37, 37);
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+/*Div containing fontawesome and text*/
+.nav__brand {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 12%;
+    height: 100%; /*Doesnt match perfect with auto*/
+}
+
+/*Font awesome element*/
+.nav__logo {
+    height: 30px;
+    padding: 5%;
+}
+
+
+a {
+    text-decoration: none;
+    color: white;
+    margin: 5px;
+    padding: 16px 5px 15px 5px;
+    
+}
+
+a:hover {
+    background-color: rgb(255, 50, 50);
+
+} 
